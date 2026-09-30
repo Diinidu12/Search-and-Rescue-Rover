@@ -58,7 +58,7 @@ This rover was built to:
 - Operate in **rough terrain** and high-heat zones.
 
 
-<img width="720" height="608" alt="link1" src="https://github.com/user-attachments/assets/4f909c88-1672-4954-8553-b1e8976ded93" />
+<img width="373" height="378" alt="link3" src="https://github.com/user-attachments/assets/5beea983-49bf-4e07-99b9-80913dc91316" />
 <img width="671" height="720" alt="link2" src="https://github.com/user-attachments/assets/b7976186-1494-4103-89c5-6409407e3684" />
 <img width="1002" height="939" alt="gui" src="https://github.com/user-attachments/assets/e1465958-7335-4830-a340-80e7237037ca" />
 
