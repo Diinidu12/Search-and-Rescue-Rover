@@ -60,7 +60,5 @@ This rover was built to:
 
 <img width="373" height="378" alt="link3" src="https://github.com/user-attachments/assets/5beea983-49bf-4e07-99b9-80913dc91316" />
 <img width="671" height="720" alt="link2" src="https://github.com/user-attachments/assets/b7976186-1494-4103-89c5-6409407e3684" />
-<img width="1002" height="939" alt="gui" src="https://github.com/user-attachments/assets/e1465958-7335-4830-a340-80e7237037ca" />
-
 
 
